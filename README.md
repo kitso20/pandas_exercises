@@ -13,7 +13,6 @@ Learn one more topic and do more exercises. If you are stuck, don't go directly 
 
 Suggestions and collaborations are more than welcome.🙂 Please open an issue or make a PR indicating the exercise and your problem/solution.
 
-# Lessons
 
 |				                                  |				                                   |                   |
 |:-----------------------------------------------:|:----------------------------------------------:|:-----------------:|
